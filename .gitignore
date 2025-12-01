@@ -1,0 +1,16 @@
+# Carpetas de NetBeans / compilación
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Archivos específicos de sistema operativo
+.DS_Store
+Thumbs.db
